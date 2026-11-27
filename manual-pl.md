@@ -4,4 +4,8 @@ osiąga na drodze poziomej o nawierzchni twardej, suchej i czystej. Wpisz warto�
 
 Po wpisaniu tej wartości aplikacja jest gotowa do użycia. Możesz teraz dotknąć strzałkę w lewo w lewym górnym rogu, aby wrócić do głównej części aplikacji.
 # Korzystanie z aplikacji
+## Informacje ogólne
+- Możesz dotknąć przycisk ze znakiem zapytania (?), aby uzyskać informacje dotyczące ustawienia obok przycisku (takie jak wytłumaczenie, czym jest to ustawienie oraz przykładowe wartości).
+- W nawiasach kwadratowych ([]) wyświetlana jest jednostka, w której możesz wprowadzić dane. Jednostki możesz zmienić (patrz: Zmiana jednostek).
 ## Droga zatrzymania
+Duży napis na górze pokazuje Twoją drogę zatrzymania obliczoną na podstawie wprowadzonych danych (domyślnie w metrach).
