@@ -9,3 +9,5 @@ Po wpisaniu tej wartości aplikacja jest gotowa do użycia. Możesz teraz dotkn�
 - W nawiasach kwadratowych ([]) wyświetlana jest jednostka, w której możesz wprowadzić dane. Jednostki możesz zmienić (patrz: Zmiana jednostek).
 ## Droga zatrzymania
 Duży napis na górze pokazuje Twoją drogę zatrzymania obliczoną na podstawie wprowadzonych danych (domyślnie w metrach).
+## Prędkość
+Drugi napis od góry pokazuje Twoją prędkość według GPS urządzenia (domyślnie w km/h).
