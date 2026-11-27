@@ -15,3 +15,7 @@ Drugi napis od góry pokazuje Twoją prędkość według GPS urządzenia (domyś
 Podstawowym sposobem na zmianę nachylenia jest dotknięcie pola z wartością nachylenia i manualne wpisanie wartości. Można też skorzystać z suwaka lub przycisków. Dotknij przycisk z odpowiednią wartością, aby ustawić nachylenie na tę wartość.
 ## Stan nawierzchni
 Na samym dole znajdują się przyciski, które pozwalają na ustawienie odpowiedniego stanu nawierzchni. Dotknij przycisku, aby ustawić stan na odpowiadający ikonie.
+## Zmiana jednostek
+Aby zmienić jednostki, dotknij ikony koła zębatego w prawym górnym rogu, następnie dotknij przycisku z napisem „Jednostki”. Wybierz jednostki, których chcesz używać.
+## Obliczanie opóźnienia na podstawie siły hamowania i RMC
+Aplikacja pozwala na obliczenie opóźnienia zamiast manualnego wprowadzenia wartości. Aby skorzystać z funkcji, dotknij „Oblicz opóźnienie na podstawie siły hamowania i RMC” aby przełączyć opcję (obok napisu powinien się wyświetlać ptaszek). Wprowadź siłę hamowania i rzeczywistą masę całkowitą (RMC). Jeśli opcja obliczania opóźnienia na podstawie siły hamowania i RMC jest włączona, wprowadzone opóźnienie nie będzie brane pod uwagę, nawet jeśli zmienisz wartość.
