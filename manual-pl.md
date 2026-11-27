@@ -11,3 +11,7 @@ Po wpisaniu tej wartości aplikacja jest gotowa do użycia. Możesz teraz dotkn�
 Duży napis na górze pokazuje Twoją drogę zatrzymania obliczoną na podstawie wprowadzonych danych (domyślnie w metrach).
 ## Prędkość
 Drugi napis od góry pokazuje Twoją prędkość według GPS urządzenia (domyślnie w km/h).
+## Nachylenie
+Podstawowym sposobem na zmianę nachylenia jest dotknięcie pola z wartością nachylenia i manualne wpisanie wartości. Można też skorzystać z suwaka lub przycisków. Dotknij przycisk z odpowiednią wartością, aby ustawić nachylenie na tę wartość.
+## Stan nawierzchni
+Na samym dole znajdują się przyciski, które pozwalają na ustawienie odpowiedniego stanu nawierzchni. Dotknij przycisku, aby ustawić stan na odpowiadający ikonie.
