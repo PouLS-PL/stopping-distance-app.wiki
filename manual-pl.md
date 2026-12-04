@@ -7,6 +7,7 @@ Po wpisaniu tej wartości aplikacja jest gotowa do użycia. Możesz teraz dotkn�
 ## Informacje ogólne
 - Możesz dotknąć przycisk ze znakiem zapytania (?), aby uzyskać informacje dotyczące ustawienia obok przycisku (takie jak wytłumaczenie, czym jest to ustawienie oraz przykładowe wartości).
 - W nawiasach kwadratowych ([]) wyświetlana jest jednostka, w której możesz wprowadzić dane. Jednostki możesz zmienić (patrz: Zmiana jednostek).
+- Aby zmienić ustawienia, dotknij ikonę koła zębatego w prawym górnym rogu. Aby zapisać ustawienia i powrócić do ekranu głównego, dotknij strzałkę w lewym górnym rogu.
 ## Droga zatrzymania
 Duży napis na górze pokazuje Twoją drogę zatrzymania obliczoną na podstawie wprowadzonych danych (domyślnie w metrach).
 ## Prędkość
